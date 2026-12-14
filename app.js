@@ -1,7 +1,6 @@
 (function () {
-  // ★ 1단계에서 발급받은 Google Apps Script 웹 앱 URL을 아래에 붙여넣으세요.
+  // ★ 발급받은 Google Apps Script 웹 앱 URL을 아래에 붙여넣으세요.
   const GAS_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbw-zFY1Ebs4h7KNHSlKEgk0PS6FMHnhXFYdRFRN5Odt-NJe7VuNB4GOSKZ9fppYbIYx/exec";
-
   const STORAGE_KEYS = {
     CUSTOM_EXAMS: "herbal_cbt_custom_exams_v1",
     HISTORY: "herbal_cbt_history_v1",
@@ -100,6 +99,7 @@
   function getAllExams() {
     return [
       ...state.customExams,
+      ...(window.KILLCAM_EXAMS || []),
       ...(window.BUILTIN_EXAMS || []),
       ...(window.MOONYAKSA_EXAMS || [])
     ];
@@ -229,6 +229,7 @@
     const container = $("exam-list");
     const all = getAllExams();
     const filtered = all.filter((exam) => {
+      if (state.examFilter === "killcam") return exam.category === "killcam";
       if (state.examFilter === "builtin") return exam.category === "builtin";
       if (state.examFilter === "moonyaksa") return exam.category === "moonyaksa";
       if (state.examFilter === "custom") return exam.category === "custom";
@@ -252,11 +253,14 @@
         const extraSubjectCount = Math.max(0, subjects.length - visibleSubjects.length);
         const isCustom = exam.category === "custom";
         const isMoonyaksa = exam.category === "moonyaksa";
-        const badgeClass = isCustom ? "custom" : isMoonyaksa ? "moonyaksa" : "";
+        const isKillcam = exam.category === "killcam";
+        const badgeClass = isCustom ? "custom" : isMoonyaksa ? "moonyaksa" : isKillcam ? "killcam" : "";
         const badgeLabel = isCustom
           ? "CSV 제작 모의고사"
           : isMoonyaksa
           ? "문약사 모의고사"
+          : isKillcam
+          ? "킬캠 모의고사"
           : "기출 모의고사";
         const hasTwoSessions =
           exam.questions.some((q) => q.session === 1) &&
@@ -737,7 +741,7 @@
     state.reviewFilter = "all";
 
     const isBuiltinSource =
-      (s.exam.category === "builtin" || s.exam.category === "moonyaksa") &&
+      (s.exam.category === "builtin" || s.exam.category === "moonyaksa" || s.exam.category === "killcam") &&
       !String(s.exam.id || "").startsWith("retry-");
     const historyEntry = {
       id: `hist-${Date.now()}`,
