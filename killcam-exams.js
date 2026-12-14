@@ -1267,7 +1267,8 @@ window.KILLCAM_EXAMS = [
         "answer": 4,
         "explanation": ""
       }
-    ]
+    ],
+    "password": "0009"
   },
   {
     "id": "killcam-1-2",
@@ -2676,6 +2677,7 @@ window.KILLCAM_EXAMS = [
         "answer": 4,
         "explanation": ""
       }
-    ]
+    ],
+    "password": "0009"
   }
 ];

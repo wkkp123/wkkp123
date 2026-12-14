@@ -15,6 +15,7 @@
     reviewFilter: "all",
     user: null, // { name: string, id: string }
     pendingStartExam: null, // 로그인 후 바로 시작할 시험
+    pendingPasswordExam: null, // 비밀번호 확인 후 시작할 시험
     customExams: [],
     history: [],
     session: null,
@@ -148,7 +149,7 @@
   }
 
   function isAnyModalOpen() {
-    return ["modal-csv", "modal-submit", "modal-history", "modal-login", "modal-admin-auth"].some(
+    return ["modal-csv", "modal-submit", "modal-history", "modal-login", "modal-admin-auth", "modal-exam-password"].some(
       (id) => !$(id).classList.contains("hidden")
     );
   }
@@ -281,7 +282,7 @@
                 </span>
                 <span class="meta-chip">${exam.questions.length}문항 · ${exam.timeLimitMinutes}분</span>
               </div>
-              <h3>${escapeHtml(exam.title)}</h3>
+              <h3>${getExamPassword(exam) ? "🔒 " : ""}${escapeHtml(exam.title)}</h3>
               <p class="exam-card-desc">${escapeHtml(exam.description || "5지선다형 CBT 모의고사")}</p>
               <div class="exam-meta-list">
                 ${visibleSubjects.map((s) => `<span class="meta-chip">${escapeHtml(s)}</span>`).join("")}
@@ -321,6 +322,14 @@
   }
 
   // ==================== CBT EXAM VIEW ====================
+  function getExamPassword(exam) {
+    if (!exam) return null;
+    if (exam.password) return String(exam.password);
+    const id = exam.sourceExamId || exam.id;
+    if (id === "killcam-1-1" || id === "killcam-1-2") return "0009";
+    return null;
+  }
+
   function requestStartExam(exam) {
     if (!state.user || !state.user.name) {
       state.pendingStartExam = exam;
@@ -330,6 +339,35 @@
       setTimeout(() => $("login-user-name").focus(), 50);
       return;
     }
+
+    const requiredPw = getExamPassword(exam);
+    if (requiredPw) {
+      state.pendingPasswordExam = exam;
+      $("exam-pw-desc").textContent = `"${exam.title}"에 입장하려면 비밀번호를 입력해 주세요.`;
+      $("exam-pw-input").value = "";
+      $("exam-pw-error").classList.add("hidden");
+      openModal("modal-exam-password");
+      setTimeout(() => $("exam-pw-input").focus(), 50);
+      return;
+    }
+
+    startExam(exam);
+  }
+
+  function submitExamPassword() {
+    const exam = state.pendingPasswordExam;
+    if (!exam) return;
+    const requiredPw = getExamPassword(exam);
+    const entered = $("exam-pw-input").value.trim();
+
+    if (entered !== requiredPw) {
+      $("exam-pw-error").classList.remove("hidden");
+      $("exam-pw-input").select();
+      return;
+    }
+
+    state.pendingPasswordExam = null;
+    closeModal("modal-exam-password");
     startExam(exam);
   }
 
@@ -1445,7 +1483,16 @@
       if (state.pendingStartExam) {
         const nextExam = state.pendingStartExam;
         state.pendingStartExam = null;
-        startExam(nextExam);
+        requestStartExam(nextExam);
+      }
+    });
+
+    // 시험 비밀번호 모달 확인
+    $("btn-confirm-exam-pw").addEventListener("click", submitExamPassword);
+    $("exam-pw-input").addEventListener("keydown", (e) => {
+      if (e.key === "Enter") {
+        e.preventDefault();
+        submitExamPassword();
       }
     });
 

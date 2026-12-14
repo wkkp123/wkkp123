@@ -460,6 +460,28 @@
     </div>
   </div>
 
+  <!-- 모달: 시험 비밀번호 확인 -->
+  <div id="modal-exam-password" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-exam-pw-title">
+    <div class="modal-card modal-sm">
+      <div class="modal-header">
+        <h3 id="modal-exam-pw-title">🔒 시험 비밀번호 입력</h3>
+        <button class="modal-close" data-close-modal="modal-exam-password" type="button" aria-label="닫기">×</button>
+      </div>
+      <div class="modal-body">
+        <p id="exam-pw-desc" class="submit-summary-text">이 모의고사에 응시하려면 비밀번호를 입력해 주세요.</p>
+        <label class="form-field">
+          <span>비밀번호</span>
+          <input id="exam-pw-input" type="password" inputmode="numeric" placeholder="비밀번호 4자리 입력" autocomplete="off" />
+        </label>
+        <div id="exam-pw-error" class="csv-feedback error hidden">비밀번호가 올바르지 않습니다.</div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-ghost" data-close-modal="modal-exam-password" type="button">취소</button>
+        <button id="btn-confirm-exam-pw" class="btn btn-primary" type="button">확인 및 입장</button>
+      </div>
+    </div>
+  </div>
+
   <!-- 토스트 알림 -->
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
