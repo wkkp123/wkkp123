@@ -2679,5 +2679,3051 @@ window.KILLCAM_EXAMS = [
       }
     ],
     "password": "0009"
+  },
+  {
+    "id": "killcam-2-1",
+    "title": "킬캠 2-1",
+    "description": "킬캠 실전 모의고사 2-1 (1교시 · 100문항 / 100분)",
+    "category": "killcam",
+    "password": "0009",
+    "timeLimitMinutes": 100,
+    "passScore": 60,
+    "questions": [
+      {
+        "id": 1,
+        "subject": "천연물화학",
+        "type": "mcq",
+        "question": "ℓ-ephedrine을 선도물질로 하여 개발된 합성의약품은?",
+        "choices": [
+          "neostigmine",
+          "carbocromene",
+          "dextromethorphan",
+          "methamphetamine",
+          "warfarin potassium"
+        ],
+        "answer": 4,
+        "explanation": ""
+      },
+      {
+        "id": 2,
+        "subject": "천연물화학",
+        "type": "mcq",
+        "question": "A한약사는 한약재가 함유하는 유효성분의 함량을 확인하기 위하여 실험을 수행하였다. 이에 따라 유효성분의 고에너지 전자에 의하여 이온화된 상태를 활용하며 이온의 질량 대 전하 비율(m/z)을 자기장에 의하여 측정하였다. 분석을 통하여 한약재의 유효성분의 분자량을 파악하였을 때 사용한 분석법은?",
+        "choices": [
+          "UV/VIS spectrophotometry",
+          "InfraRed(IR) spectrometry",
+          "Mass spectrometry",
+          "ion exchange chromatography",
+          "Nuclear magnetic resonance spectrometry"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 3,
+        "subject": "천연물화학",
+        "type": "mcq",
+        "question": "다음 중 비환원당은?",
+        "choices": [
+          "sucrose",
+          "lactose",
+          "maltose",
+          "cellobiose",
+          "gentiobiose"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 4,
+        "subject": "천연물화학",
+        "type": "mcq",
+        "question": "다음에서 설명하는 성분은?\n• pinane형 monoterpene 골격의 배당체임\n• benzoic acid와 ester 결합을 한 benzoate 구조임\n• mouse 실험에서 진정, 진경, 항염증 작용을 나타냄",
+        "choices": [
+          "thymol",
+          "iridodial",
+          "menthol",
+          "paeoniflorin",
+          "pyrethrosine"
+        ],
+        "answer": 4,
+        "explanation": ""
+      },
+      {
+        "id": 5,
+        "subject": "천연물화학",
+        "type": "mcq",
+        "question": "다음 monoterpene 성분은 어느 골격에 해당하는가?",
+        "choices": [
+          "pinane",
+          "iridoid",
+          "bornane",
+          "menthane",
+          "secoiridoid"
+        ],
+        "answer": 2,
+        "explanation": "",
+        "images": [
+          "images/killcam2/kc2_1_nat_05.png"
+        ]
+      },
+      {
+        "id": 6,
+        "subject": "천연물화학",
+        "type": "mcq",
+        "question": "sesterterpenoid 성분은?",
+        "choices": [
+          "ginkgolide",
+          "oleanolic acid",
+          "ursolic acid",
+          "ophiobolin A",
+          "farnesol"
+        ],
+        "answer": 4,
+        "explanation": ""
+      },
+      {
+        "id": 7,
+        "subject": "천연물화학",
+        "type": "mcq",
+        "question": "아래 구조를 갖는 성분이 속한 triterpene 골격은?",
+        "choices": [
+          "oleanane",
+          "ursane",
+          "cucurbitane",
+          "dammarane",
+          "lanostane"
+        ],
+        "answer": 4,
+        "explanation": "",
+        "images": [
+          "images/killcam2/kc2_1_nat_07.png"
+        ]
+      },
+      {
+        "id": 8,
+        "subject": "천연물화학",
+        "type": "mcq",
+        "question": "다음에서 설명하는 골격은?\n• UV : 300 nm에서 흡수 극대를 나타낸다.\n• IR : 1740~1700 cm⁻¹, 1650~1620 cm⁻¹, 1570~1540 cm⁻¹에서 흡수를 나타낸다.\n• 탄소수 : 24개가 기본골격을 이룬다.",
+        "choices": [
+          "elemane",
+          "withanolide",
+          "cardenolide",
+          "bufadienolide",
+          "germacranolide"
+        ],
+        "answer": 4,
+        "explanation": ""
+      },
+      {
+        "id": 9,
+        "subject": "천연물화학",
+        "type": "mcq",
+        "question": "다음 구조식을 갖는 성분의 특징은?",
+        "choices": [
+          "abscisic acid로 낙엽, 낙화, 낙과를 촉진하는 작용",
+          "phorbol ester로 강렬한 피부자극성 발암 물질",
+          "paeoniflorin으로 진정, 진경, 항염증 작용이 있음",
+          "오미자에서 분리한 schizandrin",
+          "참깨 기름에 함유된 sesamin"
+        ],
+        "answer": 5,
+        "explanation": "",
+        "images": [
+          "images/killcam2/kc2_1_nat_09.png"
+        ]
+      },
+      {
+        "id": 10,
+        "subject": "천연물화학",
+        "type": "mcq",
+        "question": "phthalide 골격에 속하는 pyrone 성분은?",
+        "choices": [
+          "osthol",
+          "capillarin",
+          "ligustilide",
+          "dicoumarin",
+          "umbelliprenin"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 11,
+        "subject": "천연물화학",
+        "type": "mcq",
+        "question": "Chalcone 골격에 해당하는 것은?",
+        "choices": [
+          "carthamin",
+          "apigenin",
+          "quercetin",
+          "sulphuretin",
+          "medicarpine"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 12,
+        "subject": "천연물화학",
+        "type": "mcq",
+        "question": "분자 내에 hexahydroxydiphenoyl(HHDP) 또는 이것이 산화한 dehydrohexahydroxydiphenoyl(DHHDP) 그룹을 지니며, 가수 분해에 의해 ellagic acid를 생성하는 성분은?",
+        "choices": [
+          "geraniin",
+          "rhatannin",
+          "theaflavin",
+          "epigallocatechin",
+          "hamamellitannin"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 13,
+        "subject": "천연물화학",
+        "type": "mcq",
+        "question": "인동과 식물의 성분으로 loganin의 cyclopentane 환의 개열로 생성되는 secoiridoid 배당체는?",
+        "choices": [
+          "monotropein",
+          "oleuropein",
+          "gentiopicroside",
+          "sweroside",
+          "secologanin"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 14,
+        "subject": "천연물화학",
+        "type": "mcq",
+        "question": "다음 화합물들의 공통점은?\n가. filicinic acid  나. humulone  다. aspidin  라. rottlerin  마. Kosin",
+        "choices": [
+          "phloroglucinol계",
+          "diarylheptanoid",
+          "naphthalene계",
+          "대마의 성분",
+          "stilbene계"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 15,
+        "subject": "천연물화학",
+        "type": "mcq",
+        "question": "다음 화합물 중 porphyrin 유도체를 모두 고른 조합은?\n가. riboflavin  나. cyanocobalamine  다. FAD  라. hemoglobin  마. folic acid",
+        "choices": [
+          "가, 다",
+          "나, 라",
+          "가, 다, 마",
+          "가, 다, 라, 마",
+          "가, 나, 다, 라, 마"
+        ],
+        "answer": 2,
+        "explanation": ""
+      },
+      {
+        "id": 16,
+        "subject": "본초학",
+        "type": "mcq",
+        "question": "妊娠 禁忌藥의 조합으로 옳은 것은?",
+        "choices": [
+          "牽牛子, 白朮",
+          "芫花, 貝母",
+          "芒硝, 膽礬",
+          "丁香, 水蛭",
+          "紫蘇葉, 桑寄生"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 17,
+        "subject": "본초학",
+        "type": "mcq",
+        "question": "性이 비교적 溫和하여 辛散疏風의 效能으로 風熱을 疏散하여 外感表證의 風寒이나 風熱을 막론하고 모두 配合하여 應用하는 藥物은?",
+        "choices": [
+          "薄荷",
+          "桑葉",
+          "菊花",
+          "柴胡",
+          "荊芥"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 18,
+        "subject": "본초학",
+        "type": "mcq",
+        "question": "升麻의 효능으로 옳은 것은?",
+        "choices": [
+          "疏風散熱, 養肝明目, 平肝潛陽",
+          "通絡止痛, 散結消腫, 祛風除濕",
+          "補脾益氣, 燥濕和中, 寧心安神",
+          "昇陽擧陷, 發表透疹, 淸熱解毒",
+          "淸熱通便, 化痰止咳, 理氣寬中"
+        ],
+        "answer": 4,
+        "explanation": ""
+      },
+      {
+        "id": 19,
+        "subject": "본초학",
+        "type": "mcq",
+        "question": "瀉火除煩, 淸熱利濕, 凉血解毒의 효능으로 熱病의 心煩, 高熱黃疸, 血熱出血을 治療하는 藥物은?",
+        "choices": [
+          "薄荷",
+          "梔子",
+          "桑葉",
+          "菊花",
+          "升麻"
+        ],
+        "answer": 2,
+        "explanation": ""
+      },
+      {
+        "id": 20,
+        "subject": "본초학",
+        "type": "mcq",
+        "question": "淸熱燥濕, 瀉火解毒, 止血, 安胎의 效能을 가진 藥物은?",
+        "choices": [
+          "桂枝",
+          "紫蘇葉",
+          "荊芥",
+          "黃芩",
+          "防風"
+        ],
+        "answer": 4,
+        "explanation": ""
+      },
+      {
+        "id": 21,
+        "subject": "본초학",
+        "type": "mcq",
+        "question": "창가의 성약으로, 청열해독하며 소옹산결하는 효능이 있는 상국음의 구성 약재는?",
+        "choices": [
+          "連翹",
+          "檳榔",
+          "蒲公英",
+          "魚腥草",
+          "桑葉"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 22,
+        "subject": "본초학",
+        "type": "mcq",
+        "question": "攻下藥 중에서 淸熱瀉火의 효능이 있는 약물은?",
+        "choices": [
+          "芒硝",
+          "皂莢",
+          "烏藥",
+          "芫花",
+          "巴豆"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 23,
+        "subject": "본초학",
+        "type": "mcq",
+        "question": "瀉下劑 중 성질이 熱性하여, 積滯로 인한 腹痛과 便秘를 치료하는 약물은?",
+        "choices": [
+          "火麻仁",
+          "芫花",
+          "蘆薈",
+          "甘遂",
+          "巴豆"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 24,
+        "subject": "본초학",
+        "type": "mcq",
+        "question": "祛風濕, 通經絡, 止痹痛, 消痰逐飮, 治骨鯁의 효능으로 風濕痹痛, 關節屈伸不利, 諸骨鯁咽을 치료하는 약물은?",
+        "choices": [
+          "徐長卿",
+          "臭梧桐",
+          "金櫻子",
+          "威靈仙",
+          "五加皮"
+        ],
+        "answer": 4,
+        "explanation": ""
+      },
+      {
+        "id": 25,
+        "subject": "본초학",
+        "type": "mcq",
+        "question": "상기에 대한 설명이다. 옳지 않은 것은?",
+        "choices": [
+          "겨우살이에 속한다.",
+          "肝, 腎경에 입한다.",
+          "補肝腎 强筋骨한다.",
+          "風濕이 있는 자는 복용을 禁한다.",
+          "安胎 효능이 있다."
+        ],
+        "answer": 4,
+        "explanation": ""
+      },
+      {
+        "id": 26,
+        "subject": "본초학",
+        "type": "mcq",
+        "question": "다음 중 芳香化濕, 化中止嘔, 發表解暑의 효능이 있는 약물은?",
+        "choices": [
+          "防己",
+          "藿香",
+          "砂仁",
+          "白豆蔻",
+          "草豆蔻"
+        ],
+        "answer": 2,
+        "explanation": ""
+      },
+      {
+        "id": 27,
+        "subject": "본초학",
+        "type": "mcq",
+        "question": "薏苡仁의 효능으로 옳은 것은?",
+        "choices": [
+          "淸熱排膿",
+          "行氣解鬱",
+          "淸心除煩",
+          "軟堅散結",
+          "理氣寬中"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 28,
+        "subject": "본초학",
+        "type": "mcq",
+        "question": "淸熱利濕, 通淋, 淸肝膽濕熱 효능이 있으며, 黃疸에 사용하는 약물은?",
+        "choices": [
+          "金錢草",
+          "海金沙",
+          "燈心草",
+          "豬苓葉",
+          "三白草"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 29,
+        "subject": "본초학",
+        "type": "mcq",
+        "question": "다음에서 설명하는 약물은?\n• 辛熱燥烈하고 有毒하다.\n• 祛寒의 요약이다.\n• 回陽의 성질로 心陽을 도와 陽氣를 회복시킨다.\n• 回陽救逆의 약효가 강하여 오직 下脘에 작용하며 겸하여 祛濕하는 효능을 가진다.",
+        "choices": [
+          "附子",
+          "乾薑",
+          "高良薑",
+          "茯苓",
+          "肉桂"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 30,
+        "subject": "본초학",
+        "type": "mcq",
+        "question": "鷄內金의 설명으로 옳지 않은 것은?",
+        "choices": [
+          "닭의 모래주머니 內膜이다.",
+          "金錢草를 配合하여 結石을 치료한다.",
+          "消導하는 작용이 비교적 弱하나 健胃하고 泄瀉를 치료한다.",
+          "澁精止遺, 健胃消食의 효능이 있다.",
+          "食積脹滿, 嘔吐瀉利를 치료한다."
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 31,
+        "subject": "본초학",
+        "type": "mcq",
+        "question": "小兒疳積의 효능을 갖고 있는 驅蟲藥은?",
+        "choices": [
+          "苦楝皮",
+          "檳榔子",
+          "貫衆",
+          "使君子",
+          "榧子"
+        ],
+        "answer": 4,
+        "explanation": ""
+      },
+      {
+        "id": 32,
+        "subject": "본초학",
+        "type": "mcq",
+        "question": "收斂止血藥에 속하는 약은?",
+        "choices": [
+          "藕節",
+          "大薊",
+          "小薊",
+          "地楡",
+          "側柏葉"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 33,
+        "subject": "본초학",
+        "type": "mcq",
+        "question": "止血藥 중에서 便血, 痔出血을 치료하는 약물은?",
+        "choices": [
+          "槐花",
+          "薄荷",
+          "乳香",
+          "枳實",
+          "厚朴"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 34,
+        "subject": "본초학",
+        "type": "mcq",
+        "question": "活血祛瘀, 潤腸通便의 효능이 있는 약물은?",
+        "choices": [
+          "桃仁",
+          "烏梅",
+          "地楡",
+          "白附子",
+          "肉豆蔻"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 35,
+        "subject": "본초학",
+        "type": "mcq",
+        "question": "溫化寒痰藥에 속하는 약은?",
+        "choices": [
+          "前胡",
+          "桔梗",
+          "天南星",
+          "瓜蔞",
+          "枇杷葉"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 36,
+        "subject": "본초학",
+        "type": "mcq",
+        "question": "淸肺化痰, 利濕排膿의 效能으로 肺熱咳嗽, 黃痰, 肺癰, 腸癰을 治療하는 약물은?",
+        "choices": [
+          "葶藶子",
+          "紫蘇子",
+          "冬瓜子",
+          "白芥子",
+          "決明子"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 37,
+        "subject": "본초학",
+        "type": "mcq",
+        "question": "斂肺平喘, 收澁止帶의 효능이 있어 哮喘痰嗽, 肺熱痰喘, 帶下, 小便頻數을 치료하는 약물은?",
+        "choices": [
+          "貫衆",
+          "白果",
+          "蘇子",
+          "藕節",
+          "紫菀"
+        ],
+        "answer": 2,
+        "explanation": ""
+      },
+      {
+        "id": 38,
+        "subject": "본초학",
+        "type": "mcq",
+        "question": "熄風止痙의 효능이 있어 驚風抽搐을 치료하고, 平肝潛陽의 효능이 있어 眩暈頭痛을 치료하는 약물은?",
+        "choices": [
+          "烏藥",
+          "天麻",
+          "蒲黃",
+          "藕節",
+          "升麻"
+        ],
+        "answer": 2,
+        "explanation": ""
+      },
+      {
+        "id": 39,
+        "subject": "본초학",
+        "type": "mcq",
+        "question": "重鎭安神, 軟堅散結, 收斂固澀, 制酸止痛의 效能을 가진 약재는?",
+        "choices": [
+          "珍珠",
+          "石決明",
+          "代赭石",
+          "牡蠣",
+          "玳瑁"
+        ],
+        "answer": 4,
+        "explanation": ""
+      },
+      {
+        "id": 40,
+        "subject": "본초학",
+        "type": "mcq",
+        "question": "開竅寧神, 化濕和胃의 효능으로 痰濁蒙蔽의 神志昏亂, 健忘, 耳鳴耳聾, 濕阻痞滿 등을 治療하는 藥物은?",
+        "choices": [
+          "天麻",
+          "牡蠣",
+          "熊膽",
+          "石菖蒲",
+          "蘇合香"
+        ],
+        "answer": 4,
+        "explanation": ""
+      },
+      {
+        "id": 41,
+        "subject": "본초학",
+        "type": "mcq",
+        "question": "補氣升陽, 益衛固表, 托瘡生肌, 利水退腫의 효능을 가지는 藥物은?",
+        "choices": [
+          "人蔘",
+          "山藥",
+          "百合",
+          "大棗",
+          "黃芪"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 42,
+        "subject": "본초학",
+        "type": "mcq",
+        "question": "辛溫으로 壯陽하고 暖腎固精에 뛰어나 腎陽虛衰·精關不固의 要藥은?",
+        "choices": [
+          "韮子",
+          "蓮子肉",
+          "桑椹子",
+          "柏子仁",
+          "鎖陽"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 43,
+        "subject": "본초학",
+        "type": "mcq",
+        "question": "(ㄱ)은 肺腎傷陰(潤肺와 滋腎)에, (ㄴ)은 肺胃傷陰(潤肺·淸心·養胃)에 뛰어난 效能을 가진다.",
+        "choices": [
+          "天門冬, 麥門冬",
+          "麥門冬, 天門冬",
+          "熟地黃, 生地黃",
+          "生地黃, 熟地黃",
+          "浙貝母, 川貝母"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 44,
+        "subject": "본초학",
+        "type": "mcq",
+        "question": "이 약은 益氣除熱 作用을 하며 모든 허한, 골증노열, 婦女의 低熱에 적용하며 자한 도한에 모두 응용한다.",
+        "choices": [
+          "浮小麥",
+          "訶子",
+          "糯稻根",
+          "赤石脂",
+          "石榴皮"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 45,
+        "subject": "본초학",
+        "type": "mcq",
+        "question": "外用藥의 범주에 속하지 않는 약은?",
+        "choices": [
+          "膽礬",
+          "蟾酥",
+          "白礬",
+          "斑猫",
+          "露蜂房"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 46,
+        "subject": "예방약학",
+        "type": "mcq",
+        "question": "신종 감염병 확산을 막기 위한 역학연구를 할 때 연령별, 성별 인구수를 읍·면 단위로 매달 조사한 최근 1년간 자료를 사용하고자 한다. 이 자료는?",
+        "choices": [
+          "장래가구추계자료",
+          "생활시간조사자료",
+          "지역별고용조사자료",
+          "경제활동인구조사자료",
+          "주민등록인구통계자료"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 47,
+        "subject": "예방약학",
+        "type": "mcq",
+        "question": "포합반응 시 보효소의 활성화가 에너지의 소비에 의해 일어나는 반응은 무엇인가?",
+        "choices": [
+          "sulfate 포합반응",
+          "글루타치온 포합반응",
+          "글루코시드 포합반응",
+          "아미노산 포합반응",
+          "phosphate 포합반응"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 48,
+        "subject": "예방약학",
+        "type": "mcq",
+        "question": "다음에서 설명하는 독성 유발 물질은?\n• 고구마에 기생하는 곰팡이에서 유래되는 독소\n• 클라라세포에서 선택적 독성을 나타냄\n• 부종(edema), 울혈(congestion), 출혈(hemorrhage) 등의 손상을 유발함",
+        "choices": [
+          "aflatoxin B1",
+          "Zearalenone",
+          "doxorubicin",
+          "T-2 독소",
+          "4-Ipomeanol"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 49,
+        "subject": "예방약학",
+        "type": "mcq",
+        "question": "염색체 또는 염기쌍 변환에 의해 야기되는 독성을 확인하는 시험법은?",
+        "choices": [
+          "western blot, TLC",
+          "comet assay, HPLC",
+          "소핵시험, Ames test",
+          "flow cytometry, western blot",
+          "FISH, HPLC"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 50,
+        "subject": "예방약학",
+        "type": "mcq",
+        "question": "부패의 판정평가에 관한 설명 중 옳은 것은?",
+        "choices": [
+          "부패생성물을 화학적으로 측정하는 것은 관능검사라 한다.",
+          "유지가 변질될수록 산가는 감소한다.",
+          "유지의 변패에 의해 값이 저하되는 지표로는 요오드가이다.",
+          "부패 발생 시 pH는 점진적으로 감소한다.",
+          "세균의 증식 정도를 효소 화학적 방법으로 측정하기 위해서 K값을 확인한다."
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 51,
+        "subject": "예방약학",
+        "type": "mcq",
+        "question": "대사물인 formaldehyde와 formic acid에 의하여 망막조직 손상이라는 독성이 발현되는 지방족 알코올은?",
+        "choices": [
+          "Ethylene glycol",
+          "ethanol",
+          "methanol",
+          "chloroform",
+          "benzene"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 52,
+        "subject": "예방약학",
+        "type": "mcq",
+        "question": "수질오염 판정지표에 대한 설명으로 옳지 않은 것은?",
+        "choices": [
+          "부유물질은 수생생물의 광합성을 저해한다.",
+          "유기물의 호기적 생물분해로 용존산소가 감소한다.",
+          "BOD는 유기물질이 생물화학적으로 산화되기 위하여 소비되는 산소의 양을 말하며, mg/L로 표시한다.",
+          "총유기탄소는 물속에 존재하는 총 유기물을 연소시켜 발생하는 이산화탄소를 측정해서 구한다.",
+          "BOD가 크면 COD도 크고, BOD가 작으면 COD도 작다."
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 53,
+        "subject": "예방약학",
+        "type": "mcq",
+        "question": "조개를 먹은 후에 입 주위 지각마비와 구토가 나타나고, 이후 사지마비와 호흡곤란 등이 나타났다. 이때 일어나는 독성 작용의 기전은?",
+        "choices": [
+          "Na⁺채널 과도한 흥분",
+          "CYP450 대사 후 독성대사물로 전환",
+          "Na⁺채널 억제",
+          "Cytochrome oxidase 차단",
+          "Redox cycle에 의하여 산소라디칼 발생"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 54,
+        "subject": "예방약학",
+        "type": "mcq",
+        "question": "식품첨가물의 구비조건 중 옳지 않은 것은?",
+        "choices": [
+          "인체에 유해한 영향을 미치지 않고 안전성이 보장되어야 한다.",
+          "식품의 제조가공에 필수 불가결하다.",
+          "식품의 영양가를 높인다.",
+          "식품의 외관을 좋게 한다.",
+          "사용목적에 따른 효과를 소량으로도 충분히 나타내어야 한다."
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 55,
+        "subject": "예방약학",
+        "type": "mcq",
+        "question": "달맞이꽃 종자에 들어있는 불포화 지방산으로, 고콜레스테롤과 고지혈증 예방, 아토피성 피부염 개선, 알코올 대사 촉진 등의 효능을 가진 건강기능식품 소재는?",
+        "choices": [
+          "감마리놀렌산",
+          "리놀레산",
+          "알파리놀렌산",
+          "공액리놀렌산",
+          "에이코사펜타엔산"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 56,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "약물의 배합 시 함께 사용할 경우 치료효과를 경감시키거나 오히려 부작용을 일으킬 수 있는 경우로 처방에서 활용되지 않는 것은?",
+        "choices": [
+          "相須",
+          "相使",
+          "相畏",
+          "相殺",
+          "相惡"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 57,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "九味羌活湯의 效能은?",
+        "choices": [
+          "發汗祛濕, 兼 淸裏熱",
+          "發汗解表, 散寒祛濕",
+          "發汗解表, 疏風淸熱",
+          "發汗祛濕, 兼除煩躁",
+          "모두 아님"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 58,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "麻疹初起에 未發 또는 發疹하되 不暢하고 發熱惡風, 頭痛身痛, 咳嗽, 目赤流淚, 舌紅苔燥, 脈浮數 등을 치료하는 방제는?",
+        "choices": [
+          "桑杏湯",
+          "越婢湯",
+          "大靑龍湯",
+          "小靑龍湯",
+          "升麻葛根湯"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 59,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "小柴胡湯에서 半夏의 효능으로 가장 바람직한 것은?",
+        "choices": [
+          "燥濕化痰",
+          "和胃降逆",
+          "消痞散結",
+          "胸脘痞悶",
+          "風痰眩暈"
+        ],
+        "answer": 2,
+        "explanation": ""
+      },
+      {
+        "id": 60,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "四逆散의 效能으로 옳은 것은?",
+        "choices": [
+          "透邪解鬱, 疏肝理氣",
+          "透解鬱熱, 理氣止痛",
+          "疏肝理氣, 活血止痛",
+          "疏肝解鬱, 健脾養血",
+          "疏肝理脾, 活血通絡"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 61,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "肺, 胃의 實熱로 인한 壯熱面赤, 煩渴引飮, 汗出惡熱, 脈洪大를 淸熱生津하여 치료하는 방제는?",
+        "choices": [
+          "八正散",
+          "白虎湯",
+          "小靑龍湯",
+          "大靑龍湯",
+          "麻杏甘石湯"
+        ],
+        "answer": 2,
+        "explanation": ""
+      },
+      {
+        "id": 62,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "胃熱과 腎陰虛로 인한 頭痛, 齒痛, 齒齦出血 등의 증상을 치료하는 방제는?",
+        "choices": [
+          "玉女煎",
+          "芍藥湯",
+          "導赤散",
+          "瀉白散",
+          "當歸六黃湯"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 63,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "發熱盜汗, 面赤口乾, 心煩唇燥, 大便乾結, 小便黃赤, 舌紅, 脈數에 적합한 處方은?",
+        "choices": [
+          "淸骨散",
+          "牡蠣散",
+          "黃龍湯",
+          "調胃承氣湯",
+          "當歸六黃湯"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 64,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "表裏雙解劑에 속하며, 少陽陽明合病證에 사용되는 方劑는?",
+        "choices": [
+          "理中湯",
+          "五積散",
+          "大柴胡湯",
+          "當歸四逆湯",
+          "防風通聖散"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 65,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "五積散의 五積과 관련약재가 옳게 짝지어진 것은?",
+        "choices": [
+          "寒積 - 乾薑, 肉桂",
+          "濕積 - 茯苓, 半夏",
+          "氣積 - 藿香, 蘇葉",
+          "血積 - 丹參, 牧丹皮",
+          "痰積 - 桔梗, 甘草"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 66,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "甘溫除熱의 방제로 氣虛發熱의 증후에 사용되는 방제는?",
+        "choices": [
+          "生脈散",
+          "四君子湯",
+          "蔘苓白朮散",
+          "炙甘草湯",
+          "補中益氣湯"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 67,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "當歸補血湯의 효능은?",
+        "choices": [
+          "淸熱利膽",
+          "健脾養心",
+          "補氣生血",
+          "柔肝解痙",
+          "滋補肝腎"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 68,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "當歸芍藥散의 구성약물이 아닌 것은?",
+        "choices": [
+          "當歸",
+          "人蔘",
+          "川芎",
+          "茯苓",
+          "澤瀉"
+        ],
+        "answer": 2,
+        "explanation": ""
+      },
+      {
+        "id": 69,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "氣血不足으로 인한 五勞七傷, 陽痿證 등 모든 虛損證에 사용되는 방제는?",
+        "choices": [
+          "當歸芍藥散",
+          "炙甘草湯",
+          "滋陰健脾湯",
+          "泰山磐石散",
+          "延齡固本丹"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 70,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "寒閉證에 中風, 中氣, 中寒에 突然昏倒하고 牙關緊閉, 人事不省, 心腹卒痛, 上吐下泄, 面色蒼白하는 증상에 芳香開竅, 行氣止痛하는 처방은?",
+        "choices": [
+          "紫雪丹",
+          "行軍散",
+          "安宮牛黃丸",
+          "至寶丹",
+          "蘇合香丸"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 71,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "厚朴溫中湯의 效能으로 옳은 것은?",
+        "choices": [
+          "溫肝暖胃, 降逆止嘔",
+          "溫中補虛, 和裏緩急",
+          "溫中降逆, 和胃止嘔",
+          "行氣除滿, 溫中燥濕",
+          "溫中補脾, 理氣止痛"
+        ],
+        "answer": 4,
+        "explanation": ""
+      },
+      {
+        "id": 72,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "男女風氣, 四肢不便, 骨節疼痛, 肢體頑麻, 手足癱瘓, 語言蹇澁, 筋脈拘攣의 증상에 사용하며, 일체의 풍질에 사용하는 방제는?",
+        "choices": [
+          "歸朮破癥湯",
+          "溫經湯",
+          "血府逐瘀湯",
+          "烏藥順氣散",
+          "桃核承氣湯"
+        ],
+        "answer": 4,
+        "explanation": ""
+      },
+      {
+        "id": 73,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "桃核承氣湯은 調胃承氣湯에 桃仁과 무엇을 가하여 구성한 방제인가?",
+        "choices": [
+          "桂枝",
+          "乾薑",
+          "當歸",
+          "附子",
+          "芍藥"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 74,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "衝任脈虛損으로 인한 崩漏下血을 치료하는 膠艾湯의 효능은?",
+        "choices": [
+          "補血止血, 調經安胎",
+          "疏風養血, 淸熱除濕",
+          "疏肝淸宮, 活血通絡",
+          "淸熱瀉火, 涼血止血",
+          "活血化瘀, 消腫止痛"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 75,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "걱정, 근심, 憂鬱, 忿怒 때문에 氣鬱이 된 것을 大小便을 通利시켜 다스리고, 水鬱에도 효과가 좋은 방제는?",
+        "choices": [
+          "香蘇散",
+          "消風散",
+          "分心氣飮",
+          "吳茱萸湯",
+          "麥門冬湯"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 76,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "溫膽湯 중 竹茹, 枳實의 역할은?",
+        "choices": [
+          "淸熱除煩, 行氣化痰",
+          "滋陰化痰",
+          "補肺腎陰虛",
+          "淸熱化痰, 寬胸散結",
+          "瀉火逐痰"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 77,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "氣血虛損과 더불어 痰飮증이 겹쳐 眩暈, 耳鳴, 眼黑의 증상이 나타날 때 사용하는 방제는?",
+        "choices": [
+          "滋陰健脾湯",
+          "三子養親湯",
+          "獨活寄生湯",
+          "逍遙散",
+          "淸肝解鬱湯"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 78,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "健脾丸에 포함되어 있는 방제는?",
+        "choices": [
+          "二陳湯",
+          "四物湯",
+          "平胃散",
+          "五苓散",
+          "四君子湯"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 79,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "五味消毒飮의 조성은?",
+        "choices": [
+          "金銀花, 連翹, 蒲公英, 野菊花, 紫花地丁",
+          "金銀花, 蒲公英, 野菊花, 紫花地丁, 紫背天葵子",
+          "連翹, 蒲公英, 紫背天葵子, 野菊花, 紫花地丁",
+          "金銀花, 當歸, 蒲公英, 紫背天葵子, 紫花地丁",
+          "모두 아님"
+        ],
+        "answer": 2,
+        "explanation": ""
+      },
+      {
+        "id": 80,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "무릎관절이 붓고 아프면서 다리가 마치 학의 다리처럼 마른 鶴膝風 환자를 치료하기에 알맞은 방제는?",
+        "choices": [
+          "八正散",
+          "大防風湯",
+          "木香檳榔丸",
+          "金鎖固精丸",
+          "川芎茶調散"
+        ],
+        "answer": 2,
+        "explanation": ""
+      },
+      {
+        "id": 81,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "연속개회로방식의 분쇄방식으로 원반을 서로 반대방향으로 회전하는 특징을 가진 기기는?",
+        "choices": [
+          "Ball mill",
+          "Hammer mill",
+          "Fluid-energy mill",
+          "Roller mill",
+          "Colloid mill"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 82,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "고체의 습윤성을 평가하는데 가장 적절한 항목은?",
+        "choices": [
+          "안식각",
+          "접촉각",
+          "진밀도",
+          "하우스너비",
+          "카르 압축성"
+        ],
+        "answer": 2,
+        "explanation": ""
+      },
+      {
+        "id": 83,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "연질캡슐제의 가소제로 사용하는 것은?",
+        "choices": [
+          "글리세린",
+          "젤라틴",
+          "이산화규소",
+          "탈크",
+          "CAP"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 84,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "정제의 당의 공정에서 방수처리를 하는 단계로 옳은 것은?",
+        "choices": [
+          "밀봉",
+          "선피",
+          "중피",
+          "본피",
+          "광내기"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 85,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "항복점보다 낮은 전단응력에서는 탄성체로 작용하다가 항복점 이상의 전단응력에서는 전단응력과 전단속도 간의 선형적인 관계를 나타내는 흐름은?",
+        "choices": [
+          "뉴턴 흐름",
+          "소성흐름",
+          "유사소성흐름",
+          "딜레턴트 흐름",
+          "레오펙시"
+        ],
+        "answer": 2,
+        "explanation": ""
+      },
+      {
+        "id": 86,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "의약품의 가루와 정유성분을 함유하는 습포에 쓰이는 니상의 외용제는?",
+        "choices": [
+          "납고제",
+          "리니멘트제",
+          "연고제",
+          "파스타제",
+          "카타플라스마제"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 87,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "약물저장조형 경피흡수제의 경우, 박리지로부터 이어지는 층의 순서로 옳은 것은?",
+        "choices": [
+          "약물저장조 → 조절막 → 점착제 → 지지체",
+          "점착제 → 조절막 → 약물저장조 → 지지체",
+          "조절막 → 점착제 → 약물저장조 → 지지체",
+          "조절막 → 약물저장조 → 점착제 → 지지체",
+          "지지체 → 점착제 → 조절막 → 약물저장조"
+        ],
+        "answer": 2,
+        "explanation": ""
+      },
+      {
+        "id": 88,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "다음 중 비이온성 계면활성제는?",
+        "choices": [
+          "라우릴황산나트륨",
+          "염화벤잘코늄",
+          "약용비누",
+          "레시틴",
+          "폴리소르베이트80"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 89,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "에어로솔제의 압축가스시스템에 사용되는 수용성 분사제는?",
+        "choices": [
+          "산소",
+          "질소",
+          "이산화탄소",
+          "불화 탄화수소류",
+          "액화 석유가스류"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 90,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "난용성약물의 가용화 방법이 아닌 것은?",
+        "choices": [
+          "냉각시킨다.",
+          "난용성의 산 또는 염기의 염을 만든다.",
+          "가용성 복합체를 만든다.",
+          "계면활성제를 사용한다.",
+          "화학구조를 수식한다."
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 91,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "pH 6.0 이하이면 cholic acid로 석출되는 주사제의 용해보조제는?",
+        "choices": [
+          "sodium cholate",
+          "tween 80",
+          "glycerin",
+          "ethylenediamine",
+          "propylene glycol"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 92,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "멸균되어야 하는 제제는?",
+        "choices": [
+          "연고제",
+          "카타플라스마제",
+          "경구액제",
+          "좌제",
+          "이식제"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 93,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "건조 후 약물이 해면상이 되어 분쇄하기 쉬운 건조법은?",
+        "choices": [
+          "비등건조",
+          "분무건조",
+          "감압건조",
+          "원적외선건조",
+          "초음파건조"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 94,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "단순확산이 적용되는 법칙은?",
+        "choices": [
+          "Stokes",
+          "Noyes-Whitney",
+          "Arrhenius",
+          "Young",
+          "Fick's law"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 95,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "흡수 측면에서 소장과 비교한 직장의 특성으로 옳은 것은?",
+        "choices": [
+          "표면적이 크다.",
+          "점액 분비가 적다.",
+          "단백분해효소 활성이 크다.",
+          "흡수촉진제를 고농도로 유지할 수 있다.",
+          "직장 상부에 투여될 경우 간 초회통과를 회피할 수 있다."
+        ],
+        "answer": 4,
+        "explanation": ""
+      },
+      {
+        "id": 96,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "겉보기 분포용적(Vd)에 대한 설명이다. 적절한 것을 고르시오.",
+        "choices": [
+          "약물이 분포하는 해부생리학적 부피이다.",
+          "혈액에만 분포하는 약물을 투여한 후 혈장 중 농도를 측정하여 Vd를 구하면 혈장량을 측정할 수 있을 것이다.",
+          "70kg인 성인의 체내 총 수분량을 42L로 가정하면 Vd는 42L보다는 작은 값을 나타내야 한다.",
+          "지용성으로 인해 조직으로의 분포가 매우 잘 일어난다면 Vd는 매우 작아질 것이다.",
+          "사람마다 약물에 관계없이 고유의 값을 갖는다."
+        ],
+        "answer": 2,
+        "explanation": ""
+      },
+      {
+        "id": 97,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "신장 사구체 여과율 측정 지표(GFR)에 사용되는 물질은?",
+        "choices": [
+          "시스테인",
+          "살리실산",
+          "이눌린",
+          "페닐부타존",
+          "페니실린"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 98,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "다음 설명에 있는 이 효소는?\n장간순환을 하는 약물 중 일부는 대사체가 담즙으로 배설된 후, 이 효소에 의해 분해되어 미변화체로 다시 환원되어 장관에서 재흡수된다.",
+        "choices": [
+          "지질분해효소(lipase)",
+          "아밀라아제(amylase)",
+          "단백분해효소(protease)",
+          "펩티드분해효소(peptidase)",
+          "베타글루쿠론산분해효소(β-glucuronidase)"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 99,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "소실속도상수가 0.693 hr⁻¹인 약물 1 g을 정맥투여 한 후 2시간이 지났다. 이때 체내에 남아 있는 약물량은?",
+        "choices": [
+          "0.05 g",
+          "0.1 g",
+          "0.25 g",
+          "0.5 g",
+          "0.75 g"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 100,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "polycyclic aromatic hydrocarbon (PAH)의 주요 대사 장소는?",
+        "choices": [
+          "소장",
+          "간",
+          "대장",
+          "위",
+          "폐"
+        ],
+        "answer": 5,
+        "explanation": ""
+      }
+    ]
+  },
+  {
+    "id": "killcam-2-2",
+    "title": "킬캠 2-2",
+    "description": "킬캠 실전 모의고사 2-2 (2교시 · 100문항 / 100분)",
+    "category": "killcam",
+    "password": "0009",
+    "timeLimitMinutes": 100,
+    "passScore": 60,
+    "questions": [
+      {
+        "id": 1,
+        "subject": "천연물화학",
+        "type": "mcq",
+        "question": "Dextromethorphan의 선도화합물은?",
+        "choices": [
+          "Cocaine",
+          "Salicin",
+          "Morphine",
+          "l-ephedrine",
+          "dicoumarol"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 2,
+        "subject": "천연물화학",
+        "type": "mcq",
+        "question": "다음 사각형 안의 구조에 대한 설명으로 옳은 것은?",
+        "choices": [
+          "pentose",
+          "α-glucopyranose",
+          "polyhydroxy ketone",
+          "β-glucofuranose",
+          "aldose"
+        ],
+        "answer": 5,
+        "explanation": "",
+        "images": [
+          "images/killcam2/kc2_2_nat_02.png"
+        ]
+      },
+      {
+        "id": 3,
+        "subject": "천연물화학",
+        "type": "mcq",
+        "question": "sesquiterpene 골격에 해당하는 것은?",
+        "choices": [
+          "pinane",
+          "elemane",
+          "kaurane",
+          "thujane",
+          "pimarane"
+        ],
+        "answer": 2,
+        "explanation": ""
+      },
+      {
+        "id": 4,
+        "subject": "천연물화학",
+        "type": "mcq",
+        "question": "diterpene 기본골격인 것은?",
+        "choices": [
+          "labdane",
+          "humulane",
+          "cadinane",
+          "laurane",
+          "elemane"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 5,
+        "subject": "천연물화학",
+        "type": "mcq",
+        "question": "죽순, 오이 및 나팔꽃의 종자 등에 분포하는 식물 호르몬은?",
+        "choices": [
+          "baicalein",
+          "Gibberellin",
+          "naringenin",
+          "daidzein",
+          "carthamin"
+        ],
+        "answer": 2,
+        "explanation": ""
+      },
+      {
+        "id": 6,
+        "subject": "천연물화학",
+        "type": "mcq",
+        "question": "oleanane 형 triterpene 골격은?",
+        "choices": [
+          "그림 ①",
+          "그림 ②",
+          "그림 ③",
+          "그림 ④",
+          "그림 ⑤"
+        ],
+        "answer": 5,
+        "explanation": "",
+        "images": [
+          "images/killcam2/kc2_2_nat_06.png"
+        ]
+      },
+      {
+        "id": 7,
+        "subject": "천연물화학",
+        "type": "mcq",
+        "question": "사프란의 주두 및 치자나무의 과실에 분포하는 xanthophyll은?",
+        "choices": [
+          "chaulmoogric acid",
+          "carotene",
+          "lutein",
+          "bixin",
+          "crocin"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 8,
+        "subject": "천연물화학",
+        "type": "mcq",
+        "question": "디기탈리스의 잎에 함유된 물질의 aglycone으로 식물 pregnane은?",
+        "choices": [
+          "digitoxigenin",
+          "fucosterol",
+          "diginigenin",
+          "ergosterol",
+          "hederagenin"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 9,
+        "subject": "천연물화학",
+        "type": "mcq",
+        "question": "다음에서 설명하는 것은?\n• 협죽도과의 강심배당체 중 가장 활성이 우수하다.\n• aglycone이 수용성이 높아 정맥주사제로 사용되며, 속효성 강심배당체이다.\n• aglycone에 6개의 수산기가 있다.",
+        "choices": [
+          "bufadienolide",
+          "ouabain",
+          "lanatoside",
+          "scillaren",
+          "digitoxin"
+        ],
+        "answer": 2,
+        "explanation": ""
+      },
+      {
+        "id": 10,
+        "subject": "천연물화학",
+        "type": "mcq",
+        "question": "shikimic acid 경로로 생합성되는 성분은?",
+        "choices": [
+          "citronellol",
+          "monotropein",
+          "caffeic acid",
+          "palmitic acid",
+          "chrysanthemin A"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 11,
+        "subject": "천연물화학",
+        "type": "mcq",
+        "question": "다음 중 norlignan 성분은?",
+        "choices": [
+          "honokiol",
+          "hinokiresinol",
+          "asatone",
+          "(+)pinoresinol",
+          "futoenone"
+        ],
+        "answer": 2,
+        "explanation": ""
+      },
+      {
+        "id": 12,
+        "subject": "천연물화학",
+        "type": "mcq",
+        "question": "다음 그림과 같은 골격의 명칭은?",
+        "choices": [
+          "anthraquinone",
+          "coumarin",
+          "phthalide",
+          "phenylpropanoid",
+          "lignan"
+        ],
+        "answer": 1,
+        "explanation": "",
+        "images": [
+          "images/killcam2/kc2_2_nat_12.png"
+        ]
+      },
+      {
+        "id": 13,
+        "subject": "천연물화학",
+        "type": "mcq",
+        "question": "flavan-3-ol을 기본 골격으로 생성된 물질은?",
+        "choices": [
+          "오배자 tannin",
+          "geraniin",
+          "gallic acid",
+          "epigallocatechin gallate",
+          "chebulagic acid"
+        ],
+        "answer": 4,
+        "explanation": ""
+      },
+      {
+        "id": 14,
+        "subject": "천연물화학",
+        "type": "mcq",
+        "question": "Tropane alkaloid의 전구체가 되는 주 amino 산은?",
+        "choices": [
+          "ornithine",
+          "tyrosine",
+          "tryptamine",
+          "dopamine",
+          "dopamine"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 15,
+        "subject": "천연물화학",
+        "type": "mcq",
+        "question": "다음 중 아래의 골격을 갖는 성분은?",
+        "choices": [
+          "curcumin",
+          "puerarin",
+          "gossypol",
+          "shikonin",
+          "stilbene"
+        ],
+        "answer": 1,
+        "explanation": "",
+        "images": [
+          "images/killcam2/kc2_2_nat_15.png"
+        ]
+      },
+      {
+        "id": 16,
+        "subject": "생화학",
+        "type": "mcq",
+        "question": "glycolysis에서 물 한 분자가 빠져나가는데 관여하는 효소는?",
+        "choices": [
+          "enolase",
+          "hexokinase",
+          "pyruvate kinase",
+          "aldolase",
+          "pyruvate carboxylase"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 17,
+        "subject": "생화학",
+        "type": "mcq",
+        "question": "Pentose Phosphate Pathway를 통하여 얻어지는 중요한 생성물 두 가지는?",
+        "choices": [
+          "NADH, ATP",
+          "NADH, GTP",
+          "NADPH, ribose-5-phosphate",
+          "NADPH, ATP",
+          "NADPH, GTP"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 18,
+        "subject": "생화학",
+        "type": "mcq",
+        "question": "탄수화물 대사 관련 효소의 결손으로 글리코겐의 분해가 저해되어 나타나는 질환이 아닌 것은?",
+        "choices": [
+          "폰 기에르케병",
+          "맥카들 증후군",
+          "폼페병",
+          "코리병",
+          "고셰병"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 19,
+        "subject": "생화학",
+        "type": "mcq",
+        "question": "β-oxidation을 위해 활성화된 지방산이 mitochondria 내막을 통과할 때 어떤 물질과 결합되어 운반되는가?",
+        "choices": [
+          "carnitine",
+          "lecithin",
+          "biotin",
+          "cardiolipin",
+          "mevalonate"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 20,
+        "subject": "생화학",
+        "type": "mcq",
+        "question": "모든 단백질의 합성이 개시될 때 선두에 필요한 아미노산은 무엇인가?",
+        "choices": [
+          "Tyr",
+          "Phe",
+          "Met",
+          "Gly",
+          "Trp"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 21,
+        "subject": "생화학",
+        "type": "mcq",
+        "question": "효소 활성의 allosteric 조절에 대한 설명으로 옳은 것은?",
+        "choices": [
+          "생성물의 성질을 변화시킨다.",
+          "공유결합으로 효소를 변화시킨다.",
+          "기질과 활성자리에 대해 경쟁한다.",
+          "효소의 기질에 대한 특이성을 변화시킨다.",
+          "효소의 활성자리(촉매자리) 이외의 지역에 비공유결합 한다."
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 22,
+        "subject": "생화학",
+        "type": "mcq",
+        "question": "질소 제거 과정에서 carbamoyl phosphate로부터 citrulline이 형성될 때 필요한 물질은?",
+        "choices": [
+          "ornithine",
+          "aspartate",
+          "arginine",
+          "fumarate",
+          "argininosuccinate"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 23,
+        "subject": "생화학",
+        "type": "mcq",
+        "question": "sphingomyelin의 축적으로 인해 정신발달지연, 영아의 초기 사망과 관련한 질병은 무엇인가?",
+        "choices": [
+          "Tay-Sachs질병",
+          "Gaucher’s 질병",
+          "Niemann-Pick 질병",
+          "Krabbe’s 질병",
+          "dysbetalipoproteinemia"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 24,
+        "subject": "생화학",
+        "type": "mcq",
+        "question": "Drosha, Dicer에 의해 가공된 후, RISC와 함께 표적 mRNA에 결합하여 유전자 발현을 조절하는 것은?",
+        "choices": [
+          "miRNA",
+          "snRNA",
+          "ribosome",
+          "proteasome",
+          "RNA polymerase"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 25,
+        "subject": "생화학",
+        "type": "mcq",
+        "question": "지방산의 설명으로 옳은 것은?",
+        "choices": [
+          "소수성만 있는 단일성 화합물이다.",
+          "탄소원자의 개수는 홀수이다.",
+          "불포화지방산은 포화지방산보다 녹는점이 낮다.",
+          "불포화지방산은 단일결합만 존재한다.",
+          "포화지방산은 이중결합만 존재한다."
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 26,
+        "subject": "포제학",
+        "type": "mcq",
+        "question": "淨選이 되지 않은 枇杷葉을 탕전하는 경우 미세한 絨毛가 咽喉를 자극할 수 있다. 이 絨毛를 제거하기 위한 淨選法은?",
+        "choices": [
+          "刷淨",
+          "沸焯",
+          "剪切",
+          "漂淨",
+          "火燎"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 27,
+        "subject": "포제학",
+        "type": "mcq",
+        "question": "다음 중 茵蔯蒿를 切製飮片하기 전에 軟化시키기 가장 적절한 방법은?",
+        "choices": [
+          "淋潤法",
+          "浸潤法",
+          "漂淨法",
+          "熱水灼法",
+          "蒸煮法"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 28,
+        "subject": "포제학",
+        "type": "mcq",
+        "question": "약재를 절단했을 때 음편의 외층과 내층이 서로 분리되는 것을 일컫는 말은?",
+        "choices": [
+          "掉邊",
+          "炸心",
+          "發霉",
+          "走味",
+          "沸焯"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 29,
+        "subject": "포제학",
+        "type": "mcq",
+        "question": "胃熱로 인한 惡阻를 호소하는 환자에게 조제지침서에 따라 淸化熱痰 和胃降逆 효능이 있는 加味溫膽湯을 처방하려고 한다. 溫膽湯에 몇 가지 약재가 더해진 이 처방에 필요한 약물과 포제법으로 적절한 것은?",
+        "choices": [
+          "半夏-薑製",
+          "龍膽-酒炙",
+          "枳殼-麩炒",
+          "秦艽-炒",
+          "蒼朮-米泔水製"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 30,
+        "subject": "포제학",
+        "type": "mcq",
+        "question": "29세 남성 A씨는 친한 친구에게 사기를 당하여 전 재산을 날린 이후로 구역감과 위산이 역류하는 주증상을 호소하며, 동반하여 사기당한 생각에 분노가 치밀 때마다 옆구리가 뻐근하면서 아프며 눈도 충혈된다. 평소 몸이 약간 냉한 편이며 식습관은 매우 규칙적이라 위장에 부담이 될 만한 음식이나 습관은 철저하게 관리하여 문제가 없는 A씨에게 가장 적절한 약물과 炮製法은?",
+        "choices": [
+          "當歸-炒",
+          "黃芪-蜜炙",
+          "肉豆蔻-煨",
+          "人蔘-蒸",
+          "黃連-吳茱萸製"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 31,
+        "subject": "포제학",
+        "type": "mcq",
+        "question": "다음 설명에 해당되는 보료는?\n• 健脾작용을 높인다.\n• 白朮, 蒼朮 등의 燥性을 완화시킨다.\n• 矯臭작용을 한다.",
+        "choices": [
+          "麥麩",
+          "蛤粉",
+          "河沙",
+          "伏龍肝",
+          "滑石粉"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 32,
+        "subject": "포제학",
+        "type": "mcq",
+        "question": "30대 여자의 衝任脈이 虛寒하여 崩漏下血 증상이 있을 때 乾薑을 사용하고자 한다. 이때 溫經止血 효능을 강화하기 위한 炮製法은?",
+        "choices": [
+          "製霜法",
+          "砂燙法",
+          "炒炭法",
+          "蜜炙法",
+          "酒炙法"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 33,
+        "subject": "포제학",
+        "type": "mcq",
+        "question": "骨碎補, 狗脊 등의 絨毛를 除去하기 위하여 실시하는 炮製法은 무엇인가?",
+        "choices": [
+          "淸炒",
+          "砂炒",
+          "炒炭",
+          "酒炙",
+          "水飛法"
+        ],
+        "answer": 2,
+        "explanation": ""
+      },
+      {
+        "id": 34,
+        "subject": "포제학",
+        "type": "mcq",
+        "question": "大戟, 甘遂, 芫花, 商陸의 독성을 감소시키기 위한 공통은?",
+        "choices": [
+          "鹽炙法",
+          "油炙法",
+          "薑炙法",
+          "醋炙法",
+          "蜜炙法"
+        ],
+        "answer": 4,
+        "explanation": ""
+      },
+      {
+        "id": 35,
+        "subject": "포제학",
+        "type": "mcq",
+        "question": "續隨子의 瀉下作用을 緩和시키기 위한 炮製法은?",
+        "choices": [
+          "製絨法",
+          "製餠法",
+          "燉製法",
+          "製霜法",
+          "水飛法"
+        ],
+        "answer": 4,
+        "explanation": ""
+      },
+      {
+        "id": 36,
+        "subject": "포제학",
+        "type": "mcq",
+        "question": "약물을 약한 불(文火)로 간접 혹은 직접적으로 가열하여 충분히 건조시키는 방법은?",
+        "choices": [
+          "燉製法",
+          "乾溜法",
+          "烘焙法",
+          "明煅法",
+          "炒炭法"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 37,
+        "subject": "포제학",
+        "type": "mcq",
+        "question": "瀉下작용이 가장 弱한 大黃炮製品은?",
+        "choices": [
+          "酒炙大黃",
+          "酒蒸大黃",
+          "大黃炭",
+          "熟大黃",
+          "醋大黃"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 38,
+        "subject": "포제학",
+        "type": "mcq",
+        "question": "芒硝, 硇砂의 공통 炮製法은?",
+        "choices": [
+          "明煅法",
+          "煅淬法",
+          "水飛法",
+          "乾餾法",
+          "提淨法"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 39,
+        "subject": "포제학",
+        "type": "mcq",
+        "question": "生用하면 오로지 活血化瘀하는 데 장점이 있으며, 炒製 후에는 酸味가 減弱되어 胃에 대한 자극성이 완화되며, 和中消食·化積 작용을 도와주어 積食停滯, 脾虛食滯에 常用되는 약물은?",
+        "choices": [
+          "山楂",
+          "神麯",
+          "麥芽",
+          "穀芽",
+          "酸棗仁"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 40,
+        "subject": "포제학",
+        "type": "mcq",
+        "question": "紫河車의 포제 시 사용되는 보료는?",
+        "choices": [
+          "甘草",
+          "麥麩",
+          "米醋",
+          "川椒",
+          "黃連"
+        ],
+        "answer": 4,
+        "explanation": ""
+      },
+      {
+        "id": 41,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "방제의 配伍방법 중에서 臣藥의 의미는?",
+        "choices": [
+          "反佐 작용을 일으킨다.",
+          "兼症이나 次要症狀을 직접 치료한다.",
+          "君藥의 毒性을 制約하거나 消除한다.",
+          "君藥을 보조해서 치료작용을 증강한다.",
+          "方 중의 모든 약들이 病所에 도달할 수 있도록 한다."
+        ],
+        "answer": 4,
+        "explanation": ""
+      },
+      {
+        "id": 42,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "發汗解表, 淸熱除煩의 효능을 가지는 方劑는?",
+        "choices": [
+          "桂枝湯",
+          "十棗湯",
+          "大黃附子湯",
+          "三物備急丸",
+          "大靑龍湯"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 43,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "越婢湯에서 麻黃과 石膏의 配合意義는?",
+        "choices": [
+          "溫經養血",
+          "行氣止痛",
+          "理氣活血",
+          "水道通調",
+          "補血散寒"
+        ],
+        "answer": 4,
+        "explanation": ""
+      },
+      {
+        "id": 44,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "대함흉탕의 效能은?",
+        "choices": [
+          "峻下熱結",
+          "輕下熱結",
+          "緩下熱結",
+          "瀉熱逐水",
+          "淸熱化痰"
+        ],
+        "answer": 4,
+        "explanation": ""
+      },
+      {
+        "id": 45,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "調和肝脾劑에 해당하는 方劑는?",
+        "choices": [
+          "四逆散",
+          "白虎湯",
+          "八正散",
+          "黃連解毒湯",
+          "當歸六黃湯"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 46,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "心熱로 인한 口舌生瘡, 心胸煩熱, 口渴面赤 또는 心熱이 小腸에 轉移되어 나타나는 小便赤澁刺痛을 치료하는 方劑는?",
+        "choices": [
+          "導赤散",
+          "八正散",
+          "猪苓湯",
+          "龍膽瀉肝湯",
+          "生薑瀉心湯"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 47,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "다음 중 玉女煎의 구성 약재는?",
+        "choices": [
+          "生地黃, 當歸, 牧丹皮, 黃連, 升麻",
+          "石膏, 熟地黃, 知母, 麥門冬, 牛膝",
+          "白頭翁, 黃柏, 黃連, 秦皮",
+          "生地黃, 熟地黃, 當歸, 黃芪, 黃芩, 黃連, 黃柏",
+          "生地黃, 木通, 甘草"
+        ],
+        "answer": 2,
+        "explanation": ""
+      },
+      {
+        "id": 48,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "寒邪가 經脈에 침입하여 肢體疼痛이 있고, 營血이 虛弱한 증상에 사용하는 방제는?",
+        "choices": [
+          "四逆湯",
+          "大建中湯",
+          "當歸四逆湯",
+          "防風通聖散",
+          "補中益氣湯"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 49,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "少陽을 和解하고 內瀉熱結하는 효능을 가진 방제는?",
+        "choices": [
+          "當歸芍藥散",
+          "溫經湯",
+          "膠艾湯",
+          "桃核承氣湯",
+          "大柴胡湯"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 50,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "歸脾湯의 구성약재와 관련 효능이 아닌 것은?",
+        "choices": [
+          "人蔘 黃芪 - 補中益氣",
+          "酸棗仁 龍眼肉 - 補血",
+          "遠志 茯神 - 寧神",
+          "熟地黃 白芍藥 - 滋陰",
+          "木香 - 理氣醒脾"
+        ],
+        "answer": 4,
+        "explanation": ""
+      },
+      {
+        "id": 51,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "炙甘草湯의 煎服法으로 잘못된 것은?",
+        "choices": [
+          "淸酒七升, 水八升으로 酒水相半한다.",
+          "生薑大棗를 넣는다.",
+          "먼저 八味를 끓여서 三升을 취하고 去滓한다.",
+          "마지막에 膠飴를 넣어서 烊化하여 녹인다.",
+          "하루 세 번 溫服한다."
+        ],
+        "answer": 4,
+        "explanation": ""
+      },
+      {
+        "id": 52,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "一貫煎의 구성약물 중 疎肝解鬱하는 약물은?",
+        "choices": [
+          "生地黃",
+          "枸杞子",
+          "沙參",
+          "麥門冬",
+          "川楝子"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 53,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "八味地黃丸으로 치료하는 腎陽不足의 증상은?",
+        "choices": [
+          "腰痛脚軟",
+          "胸膈痞悶",
+          "小便赤澁",
+          "胃痛呑酸",
+          "虛煩不眠"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 54,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "蘇合香丸의 구성 중 溫澀斂氣하는 효능이 있어 他藥의 辛香太過에 의한 正氣耗散을 防止하므로 佐使藥에 해당되는 약은?",
+        "choices": [
+          "沈香",
+          "麝香",
+          "檀香",
+          "犀角",
+          "訶子"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 55,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "玉屛風散 중에서 風邪를 제거하며, 固表하여도 邪氣를 留滯하게 하지 않고 祛邪하여도 正氣를 상하게 하지 않는 약재는?",
+        "choices": [
+          "黃芪",
+          "白朮",
+          "防風",
+          "芡實",
+          "龍骨"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 56,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "久瀉久痢로 脾腎陽虛하여 大便滑脫不禁, 下痢赤白, 膿血便, 腹痛喜按한 증상에 사용하는 방제는?",
+        "choices": [
+          "小建中湯",
+          "易黃湯",
+          "桑螵蛸散",
+          "眞人養臟湯",
+          "淸心蓮子飮"
+        ],
+        "answer": 4,
+        "explanation": ""
+      },
+      {
+        "id": 57,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "脾虛肝鬱로 濕濁이 下注한 白帶下에 사용하는 방제는?",
+        "choices": [
+          "完帶湯",
+          "四神丸",
+          "槐花散",
+          "茵蔯蒿湯",
+          "二陳湯"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 58,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "益氣和胃, 降逆化痰의 效能을 가진 것은?",
+        "choices": [
+          "四磨湯",
+          "橘皮竹茹湯",
+          "丁香柿蒂湯",
+          "旋覆代赭湯",
+          "新制橘皮竹茹湯"
+        ],
+        "answer": 4,
+        "explanation": ""
+      },
+      {
+        "id": 59,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "大便下血, 血色黯淡, 四肢不溫, 面色萎黃, 舌淡苔白, 脈沈細無力한 환자에게 사용하는 방제는?",
+        "choices": [
+          "瀉白散",
+          "四神丸",
+          "十灰散",
+          "咳血方",
+          "黃土湯"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 60,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "다음 설명에 해당하는 방제는?\n• 고혈압이나 類中風에 속하는 病證을 치료한다.\n• 肝腎陰虧로 肝陽이 上亢하여 頭目眩暈, 目脹耳鳴, 腦中熱痛을 치료한다.\n• 牛膝을 君藥으로 하며 代赭石, 龍骨, 牡蠣 등으로 구성되어 있다.",
+        "choices": [
+          "牽正散",
+          "地黃飮子",
+          "安宮牛黃丸",
+          "血府逐瘀湯",
+          "鎭肝熄風湯"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 61,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "消風散에 관한 설명은?",
+        "choices": [
+          "平熄內風劑에 속한다.",
+          "養血潤燥하는 약물이 포함되어 있다.",
+          "陰血不足과 骨蒸盜汗이 있는 사람에게 사용한다.",
+          "風疹과 濕疹에 장기간 복용하는 것이 바람직하다.",
+          "石膏 등 淸熱藥을 사용하지 않는 것이 바람직하다."
+        ],
+        "answer": 2,
+        "explanation": ""
+      },
+      {
+        "id": 62,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "濕熱이 下注하여 下肢가 痿軟無力하고 足膝이 紅腫熱痛하거나 濕熱로 인한 帶下, 下部濕瘡으로 인한 小便短黃 등의 증상에 적합한 방제의 구성은?",
+        "choices": [
+          "芍藥, 甘草",
+          "乾薑, 附子",
+          "龍骨, 牡蠣",
+          "石膏, 知母",
+          "黃柏, 蒼朮"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 63,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "痹症이 오래되어 肝腎이 兩虧하고 氣血이 부족하여 나타나는 腰膝冷痛과 肢節이 屈伸不利하고 酸軟氣弱하거나 麻木不仁하며 畏寒喜溫한 증상에 적절한 方劑는?",
+        "choices": [
+          "牽正散",
+          "大羌活湯",
+          "羌活勝濕湯",
+          "疎風活血湯",
+          "獨活寄生湯"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 64,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "實熱老痰으로 인한 癲狂驚悸와 怔忡 昏迷, 咳喘痰稠, 胸脘痞悶, 多夢怪狀, 大便秘結 등의 증상에 사용하는 방제는?",
+        "choices": [
+          "滾痰丸",
+          "導痰湯",
+          "消瘰丸",
+          "六君子湯",
+          "貝母瓜蔞散"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 65,
+        "subject": "방제학",
+        "type": "mcq",
+        "question": "仙方活命飮의 효능은?",
+        "choices": [
+          "淸心瀉火, 涼血散瘀",
+          "淸熱解毒, 消腫潰堅",
+          "回陽救急, 益氣生脈",
+          "淸熱燥濕, 調氣和血",
+          "消風淸熱, 涼血止痢"
+        ],
+        "answer": 2,
+        "explanation": ""
+      },
+      {
+        "id": 66,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "pKa가 8인 약염기성 약물이 위장관 내 pH가 6에서 8로 상승하게 되면 흡수에 어떤 영향을 주는가? (약물은 모두 녹아 있는 상태, 비이온형의 용해도는 해당 pH에서 포화되지 않았음을 가정)",
+        "choices": [
+          "비이온형 약물의 비율 증가, 흡수 감소",
+          "이온형 약물의 비율 증가, 흡수 증가",
+          "비이온형 약물의 비율 증가, 흡수 증가",
+          "이온형 약물의 비율 증가, 흡수 감소",
+          "pH 변화는 약물 흡수에 영향을 주지 않는다."
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 67,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "생체이용률을 측정해야 하는 약물은?\n가. 진통제  나. 혈관확장제  다. 항생물질  라. 혈당강하제",
+        "choices": [
+          "가, 나, 다",
+          "가, 다",
+          "나, 라",
+          "라",
+          "가, 나, 다, 라"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 68,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "전신작용이 가능하지만 간 초회통과 효과를 피하기 위해 설계한 제형은?",
+        "choices": [
+          "캡슐제",
+          "트로키",
+          "환제",
+          "박칼정",
+          "장용정"
+        ],
+        "answer": 4,
+        "explanation": ""
+      },
+      {
+        "id": 69,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "타정용 과립이 타정기의 다이로 잘 흘러들어가게 하고자 사용할 수 있는 부형제는?",
+        "choices": [
+          "PEG200",
+          "PEG400",
+          "탈크",
+          "Tween80",
+          "파라핀"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 70,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "다음 중 환제의 제법의 순서를 나타내는 것은?",
+        "choices": [
+          "환괴 → 환주 → 환제주 → 절환 → 성환",
+          "환괴 → 환주 → 절환 → 환제주 → 성환",
+          "환주 → 환괴 → 환제주 → 절환 → 성환",
+          "환주 → 환괴 → 절환 → 환제주 → 성환",
+          "환괴 → 환제주 → 환주 → 절환 → 성환"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 71,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "친수성 콜로이드에 관한 설명으로 옳지 않은 것은?",
+        "choices": [
+          "과량의 전해질을 넣으면 응결된다.",
+          "두 가지 다른 전하를 띤 콜로이드를 혼합하면 응결된다.",
+          "상호 간 혼합되지 않는 액체를 첨가하여 전기를 통하거나 가열 또는 냉동 시 응결된다.",
+          "탈수하여 석출된 응결물에 물을 첨가하여도 콜로이드가 회복되지 않는다.",
+          "에틸 알코올을 첨가한 후 양이온을 만나면 응결된다."
+        ],
+        "answer": 4,
+        "explanation": ""
+      },
+      {
+        "id": 72,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "제제의 투여 부위에 따라 초회통과효과가 달라져, 투약 시 주의가 필요한 제형은?",
+        "choices": [
+          "좌제",
+          "용해정",
+          "이식제",
+          "장용정",
+          "경피흡수제"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 73,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "다음 중 음이온성 계면활성제는?",
+        "choices": [
+          "sodium lauryl sulfate",
+          "lecithin",
+          "Tween",
+          "Span",
+          "Benzalkonium chloride"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 74,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "레모네이드 조제에 사용할 수 있는 산은?\n가. 염산  나. 시트르산  다. 타르타르산  라. 락트산",
+        "choices": [
+          "가, 나, 다, 라",
+          "가, 다",
+          "나, 라",
+          "라",
+          "가, 나, 다"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 75,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "알코올이나 에테르에 약물을 첨가하여 구성한 용매혼합물에 pyroxylin을 녹여서 만든 액상제제는?",
+        "choices": [
+          "스판슐",
+          "콜로디온",
+          "롤리팝제",
+          "리니멘트제",
+          "주정제"
+        ],
+        "answer": 2,
+        "explanation": ""
+      },
+      {
+        "id": 76,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "병원체의 전체가 아닌 면역 반응을 유도할 수 있는 항원만을 추출해서 사용하는 백신은?",
+        "choices": [
+          "접합 백신",
+          "DNA 백신",
+          "소단위 백신",
+          "약독화 생백신",
+          "불활성화 사백신"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 77,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "침출용매에 산을 소량 가하면 침출이 유리해지는 성분은?",
+        "choices": [
+          "사포닌",
+          "알칼로이드",
+          "탄닌",
+          "수지",
+          "배당체"
+        ],
+        "answer": 2,
+        "explanation": ""
+      },
+      {
+        "id": 78,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "생물학적동등성 평가 파라미터 항목만으로 묶인 것은?\n가. Cmax  나. Vd  다. AUC  라. 소변배설량",
+        "choices": [
+          "가, 나, 다",
+          "나, 라",
+          "가, 다",
+          "라",
+          "가, 나, 다, 라"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 79,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "BBB를 통하여 흡수되지 않는 물질이 맥락총을 이용하여 투과되는 관문은?",
+        "choices": [
+          "소장 - 간문맥관문",
+          "소장 - 장임파관문",
+          "혈액 - 임파관문",
+          "혈액 - 뇌 척수관문",
+          "임파액 - 뇌수질관문"
+        ],
+        "answer": 4,
+        "explanation": ""
+      },
+      {
+        "id": 80,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "UDPGA를 활성공여체로 가지는 포합반응은?",
+        "choices": [
+          "메틸포합",
+          "황산포합",
+          "초산포합",
+          "글루타치온포합",
+          "글루쿠론산포합"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 81,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "어떤 약물을 정맥주사하였을 때, 그 약물의 혈중으로부터의 소실속도는 1차식에 따른다고 한다. 소실 속도식으로 옳은 것은 어느 것인가? (단 C: 혈중 약물 농도, K: 소실속도 정수, t: 시간)",
+        "choices": [
+          "dC/dt = K",
+          "-dC/dt = K",
+          "-dC/dt = KC",
+          "dC/dt = Kt",
+          "dC/dt = C/K"
+        ],
+        "answer": 3,
+        "explanation": "",
+        "images": [
+          "images/killcam2/kc2_2_pharm_16.png"
+        ]
+      },
+      {
+        "id": 82,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "약물 C는 CYP3A4 효소에 의해 대사되는 약물이다. 이 약물 복용 중 환자가 자몽주스를 섭취할 경우 예상되는 변화는?",
+        "choices": [
+          "AUC 감소, 반감기 감소",
+          "AUC 감소, 반감기 증가",
+          "AUC 증가, 반감기 증가",
+          "AUC 증가, 반감기 감소",
+          "AUC·반감기 모두 변화 없음"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 83,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "약물의 분포용적의 정의는?",
+        "choices": [
+          "체내약물량 ÷ 생체반감기",
+          "체내약물량 × 혈중농도",
+          "체내약물량 ÷ 혈중농도",
+          "체내약물량 × 클리어런스",
+          "체내약물량 ÷ 클리어런스"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 84,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "분말로 된 한약을 멸균하는 데 가장 좋은 방법은?",
+        "choices": [
+          "자비멸균법",
+          "가스멸균법",
+          "간헐멸균법",
+          "화염멸균법",
+          "유통증기멸균법"
+        ],
+        "answer": 2,
+        "explanation": ""
+      },
+      {
+        "id": 85,
+        "subject": "약제학",
+        "type": "mcq",
+        "question": "약물의 용해성에 대한 설명으로 옳은 것은?",
+        "choices": [
+          "알킬기가 길어지면 수용성이 증가한다.",
+          "동종 약품인 경우, 무정형이 결정형보다 물에 용해하기 쉽다.",
+          "트랜스체는 시스체보다 물에 용해하기 쉽다.",
+          "탄화수소사슬의 가지가 나뉘면 지용성이 증가한다.",
+          "할로겐기가 도입되면 수용성이 증가한다."
+        ],
+        "answer": 2,
+        "explanation": ""
+      },
+      {
+        "id": 86,
+        "subject": "약물학",
+        "type": "mcq",
+        "question": "상경적 길항약을 지속적으로 사용하는 경우 수용체 수가 상승하는 현상은?",
+        "choices": [
+          "상향조절",
+          "하향조절",
+          "잉여수용체",
+          "다제내성",
+          "화학적 길항"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 87,
+        "subject": "약물학",
+        "type": "mcq",
+        "question": "다음 중 catechol-O-methyl-transferase에 의해 대사되지 않는 약물은?",
+        "choices": [
+          "norepinephrine",
+          "epinephrine",
+          "serotonin",
+          "isoproterenol",
+          "dopamine"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 88,
+        "subject": "약물학",
+        "type": "mcq",
+        "question": "다음 중 β₁-아드레날린 수용체에 대한 작용이 가장 뚜렷하며, 급성 심부전이나 심장성 쇼크에 사용하는 약물은?",
+        "choices": [
+          "salbutamol",
+          "phenylephrine",
+          "propranolol",
+          "clonidine",
+          "dobutamine"
+        ],
+        "answer": 5,
+        "explanation": ""
+      },
+      {
+        "id": 89,
+        "subject": "약물학",
+        "type": "mcq",
+        "question": "α수용체를 차단하며 자궁수축 작용과 편두통 치료에 쓰이는 약물은?",
+        "choices": [
+          "phentolamine",
+          "oxytocin",
+          "ergotamine",
+          "oxybutynin",
+          "phenylephrine"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 90,
+        "subject": "약물학",
+        "type": "mcq",
+        "question": "부작용으로 기립성 저혈압을 일으키는 약물군은?",
+        "choices": [
+          "ACE 억제약",
+          "α₁-수용체 차단약",
+          "β₂-수용체 차단약",
+          "serotonin 수용체 차단약",
+          "histamine H1-수용체 차단약"
+        ],
+        "answer": 2,
+        "explanation": ""
+      },
+      {
+        "id": 91,
+        "subject": "약물학",
+        "type": "mcq",
+        "question": "알도스테론 수용체 길항제로서 간경화로 인한 부종 치료에 사용되는 약물은?",
+        "choices": [
+          "mannitol",
+          "furosemide",
+          "acetazolamide",
+          "spironolactone",
+          "hydrochlorothiazide"
+        ],
+        "answer": 4,
+        "explanation": ""
+      },
+      {
+        "id": 92,
+        "subject": "약물학",
+        "type": "mcq",
+        "question": "serotonin 효능약으로 급성 편두통 치료에 이용되는 약물은?",
+        "choices": [
+          "ondansetron",
+          "sumatriptan",
+          "cetirizine",
+          "cromolyn sodium",
+          "ketanserin"
+        ],
+        "answer": 2,
+        "explanation": ""
+      },
+      {
+        "id": 93,
+        "subject": "약물학",
+        "type": "mcq",
+        "question": "Aldehyde dehydrogenase를 억제하는 기전으로 사용되는 알코올 중독 치료약은?",
+        "choices": [
+          "Disulfiram",
+          "Naltrexone",
+          "Acamprosate",
+          "Chlordiazepoxide",
+          "Lorazepam"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 94,
+        "subject": "약물학",
+        "type": "mcq",
+        "question": "골격근에서 흥분-수축결합을 방해해 연축 억제작용을 나타내며 악성고열증 치료에도 사용할 수 있는 약물은?",
+        "choices": [
+          "dantrolene",
+          "baclofen",
+          "ropivacaine",
+          "acetazolamide",
+          "valproate"
+        ],
+        "answer": 1,
+        "explanation": ""
+      },
+      {
+        "id": 95,
+        "subject": "약물학",
+        "type": "mcq",
+        "question": "레보도파(levodopa)를 이용하여 파킨슨병을 치료할 때 carbidopa를 병용하는 이유는?",
+        "choices": [
+          "dopamine 수용체 활성화",
+          "말초 dopamine 유리 증가",
+          "DOPA decarboxylase 억제",
+          "MAO-B 억제",
+          "혈중 levodopa 반감기 감소"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 96,
+        "subject": "약물학",
+        "type": "mcq",
+        "question": "다음 중 ‘우울증 치료제’에 대한 설명으로 옳지 않은 것은?",
+        "choices": [
+          "SSRI는 SERT를 억제하여 세로토닌 농도를 증가시키며, 상대적으로 안전성이 높다.",
+          "SNRI는 세로토닌과 노르에피네프린 모두 재흡수를 억제하며, 고용량에서 혈압 상승 가능성이 있다.",
+          "TCA는 SERT/NET 억제뿐만 아니라 muscarinic, H1, α-수용체까지 차단하여 다양한 부작용을 일으킨다.",
+          "Bupropion은 성기능 부작용이 흔해 환자 순응도가 낮다.",
+          "MAOI는 tyramine과 상호작용 시 고혈압 위기를 유발할 수 있다."
+        ],
+        "answer": 4,
+        "explanation": ""
+      },
+      {
+        "id": 97,
+        "subject": "약물학",
+        "type": "mcq",
+        "question": "혈소판의 ADP 경로를 억제하여 혈소판 응집을 감소시키는 항혈소판약은?",
+        "choices": [
+          "rifampin",
+          "warfarin",
+          "rofecoxib",
+          "prasugrel",
+          "dipyridamole"
+        ],
+        "answer": 4,
+        "explanation": ""
+      },
+      {
+        "id": 98,
+        "subject": "약물학",
+        "type": "mcq",
+        "question": "PPAR-α의 리간드로 작용하여 LPL, apo A-Ⅰ 및 apo A-Ⅱ의 전사를 상향 조절하고 apo C-Ⅲ의 전사는 하향 조절하여 고중성지방혈증 치료에 사용되는 약물은?",
+        "choices": [
+          "heparin",
+          "ezetimibe",
+          "gemfibrozil",
+          "simvastatin",
+          "cholestyramine"
+        ],
+        "answer": 3,
+        "explanation": ""
+      },
+      {
+        "id": 99,
+        "subject": "약물학",
+        "type": "mcq",
+        "question": "GH 길항약이면서 Somatostatin 유도체가 아닌 것은?",
+        "choices": [
+          "hCG",
+          "Octreotide",
+          "Lanreotide",
+          "Pegvisomant",
+          "PTU"
+        ],
+        "answer": 4,
+        "explanation": ""
+      },
+      {
+        "id": 100,
+        "subject": "약물학",
+        "type": "mcq",
+        "question": "자극성 완하약으로 장운동을 유발하여 만성 변비를 치료하는 약물은?",
+        "choices": [
+          "bisacodyl",
+          "cimetidine",
+          "loperamide",
+          "omeprazole",
+          "cholestyramine"
+        ],
+        "answer": 1,
+        "explanation": ""
+      }
+    ]
   }
 ];
