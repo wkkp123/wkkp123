@@ -2683,10 +2683,10 @@ window.KILLCAM_EXAMS = [
   {
     "id": "killcam-2-1",
     "title": "킬캠 2-1",
-    "description": "킬캠 실전 모의고사 2-1 (1교시 · 100문항 / 100분)",
+    "description": "킬캠 실전 모의고사 2-1 (1교시 · 100문항 / 80분)",
     "category": "killcam",
     "password": "0009",
-    "timeLimitMinutes": 100,
+    "timeLimitMinutes": 80,
     "passScore": 60,
     "questions": [
       {
@@ -4203,10 +4203,10 @@ window.KILLCAM_EXAMS = [
   {
     "id": "killcam-2-2",
     "title": "킬캠 2-2",
-    "description": "킬캠 실전 모의고사 2-2 (2교시 · 100문항 / 100분)",
+    "description": "킬캠 실전 모의고사 2-2 (2교시 · 100문항 / 80분)",
     "category": "killcam",
     "password": "0009",
-    "timeLimitMinutes": 100,
+    "timeLimitMinutes": 80,
     "passScore": 60,
     "questions": [
       {
